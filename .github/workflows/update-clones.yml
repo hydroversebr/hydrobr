@@ -29,7 +29,7 @@ jobs:
 
       - name: Executar script de atualização
         env:
-          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }} # Token automático do Actions
+          GITHUB_PAT: ${{ secrets.TRAFFIC_PAT }}  # Token automático do Actions
         run: Rscript inst/scripts/update_clones.R
 
       - name: Fazer commit e push das alterações
