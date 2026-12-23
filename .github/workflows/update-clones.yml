@@ -37,6 +37,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add inst/extdata/clones_history.csv
+          [ -f inst/extdata/clones_badge.json ] && git add inst/extdata/clones_badge.json || true
           # Só faz commit se houver mudanças
           git diff --quiet && git diff --staged --quiet || git commit -m "Atualiza histórico de clones [skip ci]"
           git push
